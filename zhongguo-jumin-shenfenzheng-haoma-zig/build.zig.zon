@@ -1,0 +1,16 @@
+.{
+    .name = .zhongguo_jumin_shenfenzheng,
+    .version = "0.1.0",
+    .fingerprint = 0x7117f33d966c9a0d, // Changing this has security and trust implications.
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "spec",
+        "README.md",
+        "LICENSE.md",
+        "LICENSES",
+    },
+}
