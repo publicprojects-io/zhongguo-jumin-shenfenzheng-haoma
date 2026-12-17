@@ -29,9 +29,9 @@ issued or belongs to a particular person.
 
 ## Specification
 
-- [Language-neutral specification](../specifications/zhongguo-jumin-shenfenzheng-haoma-with-specifications/spec/index.md)
-- [Algorithm (pseudocode)](../specifications/zhongguo-jumin-shenfenzheng-haoma-with-specifications/spec/algorithm.md)
-- [Test vectors (JSON)](../specifications/zhongguo-jumin-shenfenzheng-haoma-with-specifications/test-vectors.json)
+- [Language-neutral specification](specifications/spec/index.md)
+- [Algorithm (pseudocode)](specifications/spec/algorithm.md)
+- [Test vectors (JSON)](specifications/test-vectors.json)
 - [Resident Identity Card](https://en.wikipedia.org/wiki/Resident_Identity_Card)
 
 ## Implementations
@@ -41,21 +41,30 @@ crate on every input:
 
 | Language | Package | Documentation | Package spec |
 |---|---|---|---|
-| C | [`zhongguo-jumin-shenfenzheng-haoma-c`](zhongguo-jumin-shenfenzheng-haoma-c/) | [README](zhongguo-jumin-shenfenzheng-haoma-c/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-c/spec/index.md) |
-| C++ | [`zhongguo-jumin-shenfenzheng-haoma-cpp`](zhongguo-jumin-shenfenzheng-haoma-cpp/) | [README](zhongguo-jumin-shenfenzheng-haoma-cpp/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-cpp/spec/index.md) |
-| C# | [`zhongguo-jumin-shenfenzheng-haoma-csharp`](zhongguo-jumin-shenfenzheng-haoma-csharp/) | [README](zhongguo-jumin-shenfenzheng-haoma-csharp/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-csharp/spec/index.md) |
-| Elixir | [`zhongguo-jumin-shenfenzheng-haoma-elixir`](zhongguo-jumin-shenfenzheng-haoma-elixir/) | [README](zhongguo-jumin-shenfenzheng-haoma-elixir/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-elixir/spec/index.md) |
-| Go | [`zhongguo-jumin-shenfenzheng-haoma-go`](zhongguo-jumin-shenfenzheng-haoma-go/) | [README](zhongguo-jumin-shenfenzheng-haoma-go/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-go/spec/index.md) |
-| Java | [`zhongguo-jumin-shenfenzheng-haoma-java`](zhongguo-jumin-shenfenzheng-haoma-java/) | [README](zhongguo-jumin-shenfenzheng-haoma-java/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-java/spec/index.md) |
-| JavaScript | [`zhongguo-jumin-shenfenzheng-haoma-javascript`](zhongguo-jumin-shenfenzheng-haoma-javascript/) | [README](zhongguo-jumin-shenfenzheng-haoma-javascript/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-javascript/spec/index.md) |
-| Kotlin | [`zhongguo-jumin-shenfenzheng-haoma-kotlin`](zhongguo-jumin-shenfenzheng-haoma-kotlin/) | [README](zhongguo-jumin-shenfenzheng-haoma-kotlin/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-kotlin/spec/index.md) |
-| PHP | [`zhongguo-jumin-shenfenzheng-haoma-php`](zhongguo-jumin-shenfenzheng-haoma-php/) | [README](zhongguo-jumin-shenfenzheng-haoma-php/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-php/spec/index.md) |
-| Python | [`zhongguo-jumin-shenfenzheng-haoma-python`](zhongguo-jumin-shenfenzheng-haoma-python/) | [README](zhongguo-jumin-shenfenzheng-haoma-python/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-python/spec/index.md) |
-| Ruby | [`zhongguo-jumin-shenfenzheng-haoma-ruby`](zhongguo-jumin-shenfenzheng-haoma-ruby/) | [README](zhongguo-jumin-shenfenzheng-haoma-ruby/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-ruby/spec/index.md) |
-| Rust | [`zhongguo-jumin-shenfenzheng-haoma-rust`](zhongguo-jumin-shenfenzheng-haoma-rust/) | [README](zhongguo-jumin-shenfenzheng-haoma-rust/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-rust/spec/index.md) |
-| Swift | [`zhongguo-jumin-shenfenzheng-haoma-swift`](zhongguo-jumin-shenfenzheng-haoma-swift/) | [README](zhongguo-jumin-shenfenzheng-haoma-swift/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-swift/spec/index.md) |
-| TypeScript | [`zhongguo-jumin-shenfenzheng-haoma-typescript`](zhongguo-jumin-shenfenzheng-haoma-typescript/) | [README](zhongguo-jumin-shenfenzheng-haoma-typescript/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-typescript/spec/index.md) |
-| Zig | [`zhongguo-jumin-shenfenzheng-haoma-zig`](zhongguo-jumin-shenfenzheng-haoma-zig/) | [README](zhongguo-jumin-shenfenzheng-haoma-zig/README.md) | [spec](zhongguo-jumin-shenfenzheng-haoma-zig/spec/index.md) |
+| C | [`implementations/c/`](implementations/c/) | [README](implementations/c/README.md) | [spec](implementations/c/spec/index.md) |
+| C++ | [`implementations/cpp/`](implementations/cpp/) | [README](implementations/cpp/README.md) | [spec](implementations/cpp/spec/index.md) |
+| C# | [`implementations/csharp/`](implementations/csharp/) | [README](implementations/csharp/README.md) | [spec](implementations/csharp/spec/index.md) |
+| Elixir | [`implementations/elixir/`](implementations/elixir/) | [README](implementations/elixir/README.md) | [spec](implementations/elixir/spec/index.md) |
+| Go | [`implementations/go/`](implementations/go/) | [README](implementations/go/README.md) | [spec](implementations/go/spec/index.md) |
+| Java | [`implementations/java/`](implementations/java/) | [README](implementations/java/README.md) | [spec](implementations/java/spec/index.md) |
+| JavaScript | [`implementations/javascript/`](implementations/javascript/) | [README](implementations/javascript/README.md) | [spec](implementations/javascript/spec/index.md) |
+| Kotlin | [`implementations/kotlin/`](implementations/kotlin/) | [README](implementations/kotlin/README.md) | [spec](implementations/kotlin/spec/index.md) |
+| PHP | [`implementations/php/`](implementations/php/) | [README](implementations/php/README.md) | [spec](implementations/php/spec/index.md) |
+| Python | [`implementations/python/`](implementations/python/) | [README](implementations/python/README.md) | [spec](implementations/python/spec/index.md) |
+| Ruby | [`implementations/ruby/`](implementations/ruby/) | [README](implementations/ruby/README.md) | [spec](implementations/ruby/spec/index.md) |
+| Rust | [`implementations/rust/`](implementations/rust/) | [README](implementations/rust/README.md) | [spec](implementations/rust/spec/index.md) |
+| Swift | [`implementations/swift/`](implementations/swift/) | [README](implementations/swift/README.md) | [spec](implementations/swift/spec/index.md) |
+| TypeScript | [`implementations/typescript/`](implementations/typescript/) | [README](implementations/typescript/README.md) | [spec](implementations/typescript/spec/index.md) |
+| Zig | [`implementations/zig/`](implementations/zig/) | [README](implementations/zig/README.md) | [spec](implementations/zig/spec/index.md) |
+
+## Repository and ownership
+
+This is the repository [`publicprojects-io/zhongguo-jumin-shenfenzheng-haoma`](https://github.com/publicprojects-io/zhongguo-jumin-shenfenzheng-haoma),
+administered by the `publicprojects-io/zhongguo-jumin-shenfenzheng-haoma-maintainers` team. Its hand-written inputs are `identifier.toml` (names,
+description, references and worked vectors) and `defs/` (the validator in each language and the
+specification's algorithm fragment); everything else is generated from them by the shared
+generator in [`publicprojects-io/identifiers`](https://github.com/publicprojects-io/identifiers).
+Change the inputs, regenerate, and every package and the specification change together.
 
 ## Privacy and security
 
@@ -65,4 +74,4 @@ store, or transmit input, and their errors carry no part of the rejected value.
 
 ## License
 
-MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](../LICENSE.md).
+MIT, Apache-2.0, BSD-3-Clause, GPL-2.0-only, GPL-3.0-only, OGL-UK-3.0, CC-BY-SA-4.0; see [LICENSE.md](LICENSE.md).

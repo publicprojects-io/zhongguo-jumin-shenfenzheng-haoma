@@ -1,0 +1,75 @@
+{
+  "identifier": "zhongguo-jumin-shenfenzheng-haoma",
+  "crate": "zhongguo-jumin-shenfenzheng-haoma",
+  "version": "0.1.0",
+  "kinds": {
+    "Characters": "characters that cannot appear in this identifier",
+    "Length": "the wrong number of characters",
+    "Checksum": "the check digit or check letter does not match",
+    "Date": "an embedded date that is not a real calendar date",
+    "Structure": "a structural rule of the scheme is broken"
+  },
+  "vectors": [
+    {
+      "id": "TV-1",
+      "input": "11010519491231002X",
+      "expected": "Ok",
+      "compact": "11010519491231002X"
+    },
+    {
+      "id": "TV-2",
+      "input": "11010519491331002X",
+      "expected": "Date",
+      "compact": "11010519491331002X"
+    },
+    {
+      "id": "TV-3",
+      "input": "11010519491231002",
+      "expected": "Length",
+      "compact": "11010519491231002"
+    },
+    {
+      "id": "TV-4",
+      "input": "01010519491231002X",
+      "expected": "Checksum",
+      "compact": "01010519491231002X"
+    },
+    {
+      "id": "TV-5",
+      "input": "110105200002290021",
+      "expected": "Ok",
+      "compact": "110105200002290021"
+    },
+    {
+      "id": "TV-6",
+      "input": "11010519000229002X",
+      "expected": "Date",
+      "compact": "11010519000229002X"
+    },
+    {
+      "id": "TV-7",
+      "input": "11010519491231002x",
+      "expected": "Characters",
+      "compact": "11010519491231002x"
+    },
+    {
+      "id": "TV-8",
+      "input": "110105491231002",
+      "expected": "Length",
+      "compact": "110105491231002"
+    },
+    {
+      "id": "TV-9",
+      "input": "§1010519491231002X",
+      "expected": "Characters",
+      "compact": "§1010519491231002X"
+    }
+  ],
+  "compact_vectors": [
+    {
+      "id": "CV-1",
+      "input": "11010519491231002X",
+      "compact": "11010519491231002X"
+    }
+  ]
+}
