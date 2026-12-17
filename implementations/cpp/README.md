@@ -37,7 +37,7 @@ project, or let CMake fetch it and link the target `publicprojects::zhongguo_jum
 include(FetchContent)
 FetchContent_Declare(zhongguo_jumin_shenfenzheng_haoma
   GIT_REPOSITORY https://github.com/publicprojects-io/zhongguo-jumin-shenfenzheng-haoma.git
-  GIT_TAG implementations/cpp/v0.1.0
+  GIT_TAG implementations/cpp/v0.1.1
   SOURCE_SUBDIR implementations/cpp)
 FetchContent_MakeAvailable(zhongguo_jumin_shenfenzheng_haoma)
 target_link_libraries(your_target PRIVATE publicprojects::zhongguo_jumin_shenfenzheng_haoma)

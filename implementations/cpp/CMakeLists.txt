@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.16)
 
 project(zhongguo_jumin_shenfenzheng_haoma
-  VERSION 0.1.0
+  VERSION 0.1.1
   DESCRIPTION "Validate the Resident Identity Card Number of China"
   HOMEPAGE_URL "https://github.com/publicprojects-io/zhongguo-jumin-shenfenzheng-haoma/tree/main/implementations/cpp"
   LANGUAGES CXX)

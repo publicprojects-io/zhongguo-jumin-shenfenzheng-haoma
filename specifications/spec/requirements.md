@@ -1,7 +1,7 @@
 ---
 title: "Requirements: Resident Identity Card Number (China)"
 identifier: zhongguo-jumin-shenfenzheng-haoma
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 

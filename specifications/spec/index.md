@@ -1,7 +1,7 @@
 ---
 title: "Specification: Resident Identity Card Number (China)"
 identifier: zhongguo-jumin-shenfenzheng-haoma
-version: 0.1.0
+version: 0.1.1
 status: accepted
 ---
 
@@ -12,7 +12,7 @@ status: accepted
 | Identifier | Resident Identity Card Number — 居民身份证号码 (Jūmín Shēnfènzhèng Hàomǎ) |
 | Country | China (中国 (Zhongguo)), ISO 3166 code `CN` |
 | Slug | `zhongguo-jumin-shenfenzheng-haoma` |
-| Version | 0.1.0 |
+| Version | 0.1.1 |
 | Status | accepted |
 | Reference implementation | [`zhongguo-jumin-shenfenzheng-haoma`](https://github.com/publicprojects-io/zhongguo-jumin-shenfenzheng-haoma/tree/main/implementations/rust) (Rust) |
 
